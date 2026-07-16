@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>De La Salle John Bosco College</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo-group" onclick="navigate('home')">
+        <img src="logo.png" alt="DLSJBC Logo" class="logo-img">
+        <div class="logo-text">
+          De La Salle<br>
+          <span>John Bosco College</span>
+        </div>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#" class="active" data-page="home" onclick="navigate('home')">Home</a></li>
+        <li><a href="#" data-page="about" onclick="navigate('about')">About</a></li>
+        <li><a href="#" data-page="admissions" onclick="navigate('admissions')">Admissions</a></li>
+        <li><a href="#" data-page="articles" onclick="navigate('articles')">Articles</a></li>
+        <li><a href="#" data-page="contact" onclick="navigate('contact')">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark Mode"></button>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#" class="active" data-page="home" onclick="navigate('home'); toggleMobileMenu()">Home</a>
+    <a href="#" data-page="about" onclick="navigate('about'); toggleMobileMenu()">About</a>
+    <a href="#" data-page="admissions" onclick="navigate('admissions'); toggleMobileMenu()">Admissions</a>
+    <a href="#" data-page="articles" onclick="navigate('articles'); toggleMobileMenu()">Articles</a>
+    <a href="#" data-page="contact" onclick="navigate('contact'); toggleMobileMenu()">Contact</a>
+  </div>
+
+  <!-- ==================== HOME PAGE ==================== -->
+  <div class="page active" id="page-home">
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          🎓 Est. 1963 · Lasallian Education
+        </div>
+        <h1>Shaping Minds,<br><span class="highlight">Transforming Lives</span></h1>
+        <p>De La Salle John Bosco College is a premier Lasallian institution committed to academic excellence, holistic formation, and service to the community.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary" onclick="navigate('admissions')">
+            Apply Now →
+          </a>
+          <a href="#" class="btn btn-outline" onclick="navigate('about')">
+            Learn More
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-bar">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="60">0</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="5000">0</div>
+          <div class="stat-label">Students Enrolled</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="200">0</div>
+          <div class="stat-label">Expert Faculty</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-label">% Graduation Rate</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header reveal">
+        <span class="section-label">Why Choose Us</span>
+        <h2>Excellence in Every Aspect</h2>
+        <p>We provide a comprehensive education that nurtures the mind, body, and spirit of every student.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card reveal">
+          <div class="card-icon">📚</div>
+          <h3>Academic Rigor</h3>
+          <p>Our curriculum is designed to challenge and inspire, with advanced programs in STEM, humanities, and the arts that prepare students for top universities worldwide.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🤝</div>
+          <h3>Lasallian Values</h3>
+          <p>Rooted in the teachings of St. John Baptist de La Salle, we instill faith, service, and community in every student, creating leaders with strong moral foundations.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🏆</div>
+          <h3>Championship Athletics</h3>
+          <p>Our sports programs develop teamwork, discipline, and physical excellence. From basketball to swimming, our teams compete at the highest levels.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🎨</div>
+          <h3>Arts & Culture</h3>
+          <p>We celebrate creativity through music, theater, visual arts, and cultural events that enrich the student experience and showcase Filipino heritage.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🔬</div>
+          <h3>Innovation Lab</h3>
+          <p>State-of-the-art laboratories and technology centers provide hands-on learning experiences in robotics, coding, and scientific research.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🌍</div>
+          <h3>Global Perspective</h3>
+          <p>International exchange programs, language immersion, and global partnerships prepare students to thrive in an interconnected world.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: var(--bg-alt);">
+      <div class="feature-row reveal">
+        <div class="feature-img">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=600&fit=crop" alt="Students studying">
+        </div>
+        <div class="feature-content">
+          <span class="section-label">Our Approach</span>
+          <h3>Student-Centered Learning</h3>
+          <p>Every classroom at DLSJBC is designed to put students at the center of their educational journey. Our teachers act as facilitators, guiding discovery and fostering critical thinking.</p>
+          <ul class="feature-list">
+            <li>Small class sizes for personalized attention</li>
+            <li>Project-based and inquiry-driven curriculum</li>
+            <li>Mentorship programs with faculty</li>
+            <li>Peer tutoring and collaborative learning</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="feature-row reverse reveal">
+        <div class="feature-img">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&h=600&fit=crop" alt="Campus building">
+        </div>
+        <div class="feature-content">
+          <span class="section-label">Our Campus</span>
+          <h3>A Place to Grow</h3>
+          <p>Our modern campus features world-class facilities designed to support every aspect of student life — from cutting-edge science labs to serene meditation gardens.</p>
+          <ul class="feature-list">
+            <li>Smart classrooms with interactive technology</li>
+            <li>Olympic-size swimming pool and gymnasium</li>
+            <li>Library with 50,000+ volumes and digital archives</li>
+            <li>Eco-friendly green spaces and solar power</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== ABOUT PAGE ==================== -->
+  <div class="page" id="page-about">
+    <div class="about-hero">
+      <h1>About Our Institution</h1>
+      <p>Discover the legacy, mission, and values that have shaped generations of Lasallian leaders since 1963.</p>
+    </div>
+
+    <section class="section">
+      <div class="section-header reveal">
+        <span class="section-label">Our Story</span>
+        <h2>Six Decades of Lasallian Education</h2>
+        <p>Founded by the De La Salle Brothers, our college has been a beacon of quality education in the region for over 60 years.</p>
+      </div>
+
+      <div class="feature-row reveal">
+        <div class="feature-img">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&h=600&fit=crop" alt="Historic building">
+        </div>
+        <div class="feature-content">
+          <h3>Our Heritage</h3>
+          <p>De La Salle John Bosco College was established in 1963 by the De La Salle Brothers with a vision to provide accessible, quality Catholic education to the youth of the community.</p>
+          <p>Named after St. John Bosco, the patron saint of youth, and following the Lasallian tradition of St. John Baptist de La Salle, the college has grown from a small schoolhouse to a comprehensive educational institution serving thousands of students.</p>
+          <p>Over the decades, we have maintained our commitment to the Lasallian core values of faith, service, and communion in mission, producing graduates who lead with integrity and compassion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: var(--bg-alt);">
+      <div class="section-header reveal">
+        <span class="section-label">Core Values</span>
+        <h2>The Lasallian Five Core Principles</h2>
+        <p>These principles guide everything we do at DLSJBC.</p>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <div class="value-icon">✝️</div>
+          <h3>Faith in the Presence of God</h3>
+          <p>We believe in God's active presence in our lives, in our work, and in our relationships with one another.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="value-icon">❤️</div>
+          <h3>Concern for the Poor & Social Justice</h3>
+          <p>We are called to respond to the needs of the poor and to work for a more just and humane society.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="value-icon">📖</div>
+          <h3>Quality Education</h3>
+          <p>We provide transformative education that touches hearts and minds, enabling students to reach their full potential.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="value-icon">🤝</div>
+          <h3>Respect for All Persons</h3>
+          <p>We honor the dignity of every person, creating an inclusive community where all are valued and respected.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="value-icon">🌟</div>
+          <h3>Inclusive Community</h3>
+          <p>We build communities where diversity is celebrated and everyone has a place at the table.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header reveal">
+        <span class="section-label">Leadership</span>
+        <h2>Meet Our Administration</h2>
+        <p>Dedicated educators and administrators guiding our institution forward.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card reveal">
+          <div class="card-icon">👨‍💼</div>
+          <h3>Br. Armin A. Luistro, FSC</h3>
+          <p><strong>President</strong><br>Leading the college with over 30 years of experience in Lasallian education and educational reform.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">👩‍💼</div>
+          <h3>Dr. Maria Elena Santos</h3>
+          <p><strong>Vice President for Academics</strong><br>PhD in Educational Leadership, championing innovative curriculum development.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">👨‍🏫</div>
+          <h3>Prof. Roberto Cruz</h3>
+          <p><strong>Dean of Student Affairs</strong><br>Committed to holistic student development and campus life excellence.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== ADMISSIONS PAGE ==================== -->
+  <div class="page" id="page-admissions">
+    <div class="about-hero">
+      <h1>Join the Lasallian Family</h1>
+      <p>Begin your journey toward academic excellence and holistic formation. Applications for AY 2026-2027 are now open.</p>
+    </div>
+
+    <section class="section">
+      <div class="section-header reveal">
+        <span class="section-label">How to Apply</span>
+        <h2>Admission Process</h2>
+        <p>Follow these simple steps to become part of the DLSJBC community.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">1</div>
+          <div class="timeline-content">
+            <h3>Online Application</h3>
+            <p>Fill out our online application form with your personal details, academic history, and program of interest. The application fee is ₱500.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">2</div>
+          <div class="timeline-content">
+            <h3>Document Submission</h3>
+            <p>Submit required documents: Form 138 (Report Card), Certificate of Good Moral Character, Birth Certificate, and 2x2 ID photos.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">3</div>
+          <div class="timeline-content">
+            <h3>Entrance Examination</h3>
+            <p>Take the DLSJBC Entrance Exam covering English, Mathematics, Science, and Abstract Reasoning. Schedule your exam date after application.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">4</div>
+          <div class="timeline-content">
+            <h3>Interview & Enrollment</h3>
+            <p>Successful candidates will be invited for an interview. Upon acceptance, complete enrollment by submitting requirements and paying fees.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: var(--bg-alt);">
+      <div class="section-header reveal">
+        <span class="section-label">Programs</span>
+        <h2>Academic Programs Offered</h2>
+        <p>Choose from a wide range of programs designed for your future success.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card reveal">
+          <div class="card-icon">🎓</div>
+          <h3>Senior High School</h3>
+          <p>STEM, ABM, HUMSS, GAS, and TVL tracks with specialized subjects and industry immersion programs.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">💻</div>
+          <h3>College of Computer Studies</h3>
+          <p>BS Computer Science, BS Information Technology, BS Information Systems with industry certifications.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">📊</div>
+          <h3>College of Business</h3>
+          <p>BS Accountancy, BS Business Administration, BS Entrepreneurship with real-world business simulations.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🏥</div>
+          <h3>College of Health Sciences</h3>
+          <p>BS Nursing, BS Medical Technology, BS Pharmacy with hospital partnerships and clinical training.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">📚</div>
+          <h3>College of Education</h3>
+          <p>BEEd, BSEd, and Certificate in Teaching programs with practicum in partner schools.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">⚖️</div>
+          <h3>College of Law & Governance</h3>
+          <p>AB Political Science, AB Legal Management, and pre-law programs with moot court training.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header reveal">
+        <span class="section-label">Scholarships</span>
+        <h2>Financial Assistance</h2>
+        <p>We believe quality education should be accessible to all deserving students.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card reveal">
+          <div class="card-icon">🏅</div>
+          <h3>Academic Scholarship</h3>
+          <p>Full or partial tuition coverage for students with outstanding academic performance. Maintained with a GPA of 1.5 or better.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🏀</div>
+          <h3>Athletic Scholarship</h3>
+          <p>For varsity athletes who demonstrate excellence in sports while maintaining academic standards.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🎨</div>
+          <h3>Cultural & Arts Scholarship</h3>
+          <p>For students with exceptional talent in music, visual arts, theater, dance, and creative writing.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== ARTICLES PAGE ==================== -->
+  <div class="page" id="page-articles">
+    <div class="about-hero">
+      <h1>News & Articles</h1>
+      <p>Stay updated with the latest happenings, achievements, and stories from the DLSJBC community.</p>
+    </div>
+
+    <section class="section">
+      <div class="articles-grid">
+        <article class="article-card reveal">
+          <img class="article-img" src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&h=400&fit=crop" alt="Graduation">
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="article-tag">Academics</span>
+              <span>March 15, 2026</span>
+            </div>
+            <h3>Class of 2026 Achieves Record-Breaking Board Exam Results</h3>
+            <p>DLSJBC graduates achieved a 98% passing rate in the recent licensure examinations, with 15 top-notchers across various programs.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card reveal">
+          <img class="article-img" src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600&h=400&fit=crop" alt="Sports event">
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="article-tag">Sports</span>
+              <span>March 10, 2026</span>
+            </div>
+            <h3>Green Archers Clinch Regional Championship Title</h3>
+            <p>Our varsity basketball team brought home the trophy after an intense final match, marking their third consecutive championship win.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card reveal">
+          <img class="article-img" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=400&fit=crop" alt="Science fair">
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="article-tag">Innovation</span>
+              <span>March 5, 2026</span>
+            </div>
+            <h3>Students Win National Robotics Competition</h3>
+            <p>Our robotics team designed an AI-powered waste segregation system that impressed judges at the National Science Fair.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card reveal">
+          <img class="article-img" src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=600&h=400&fit=crop" alt="Community service">
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="article-tag">Community</span>
+              <span>February 28, 2026</span>
+            </div>
+            <h3>500 Students Join Coastal Clean-Up Drive</h3>
+            <p>In celebration of Lasallian Service Week, students and faculty volunteered to clean 5 kilometers of coastline in partnership with local NGOs.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card reveal">
+          <img class="article-img" src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&h=400&fit=crop" alt="Library">
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="article-tag">Campus</span>
+              <span>February 20, 2026</span>
+            </div>
+            <h3>New Digital Library Opens with AI Research Tools</h3>
+            <p>The newly renovated St. La Salle Library features smart study pods, virtual reality learning stations, and access to 10,000+ digital journals.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card reveal">
+          <img class="article-img" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=400&fit=crop" alt="Tech lab">
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="article-tag">Technology</span>
+              <span>February 15, 2026</span>
+            </div>
+            <h3>Partnership with Tech Giants for STEM Program</h3>
+            <p>DLSJBC partners with leading technology companies to provide students with industry certifications and internship opportunities.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== CONTACT PAGE ==================== -->
+  <div class="page" id="page-contact">
+    <div class="about-hero">
+      <h1>Get in Touch</h1>
+      <p>We'd love to hear from you. Reach out for inquiries, visits, or just to say hello.</p>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <h3>Contact Information</h3>
+        <p>Our admissions and administrative offices are open Monday through Friday, 8:00 AM to 5:00 PM. We're here to help with any questions you may have.</p>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <h4>Address</h4>
+            <span>123 Lasallian Avenue, Brgy. San Jose<br>Bislig City, Surigao del Sur, Philippines</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <span>(086) 853-1234<br>(+63) 912-345-6789</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <span>info@dlsjbc.edu.ph<br>admissions@dlsjbc.edu.ph</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">🕐</div>
+          <div>
+            <h4>Office Hours</h4>
+            <span>Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 8:00 AM - 12:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <form onsubmit="handleSubmit(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="Juan" required>
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Dela Cruz" required>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="juan@email.com" required>
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+63 912 345 6789">
+            </div>
+            <div class="form-group full">
+              <label>Subject</label>
+              <select required>
+                <option value="">Select a subject</option>
+                <option value="admissions">Admissions Inquiry</option>
+                <option value="academic">Academic Programs</option>
+                <option value="scholarship">Scholarship Information</option>
+                <option value="visit">Campus Visit</option>
+                <option value="alumni">Alumni Affairs</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Message</label>
+              <textarea placeholder="How can we help you today?" required></textarea>
+            </div>
+            <div class="form-group full">
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; background: var(--primary); color: white;">
+                Send Message →
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <section style="background: var(--bg-alt);">
+      <div class="contact-wrapper" style="padding: 4rem 2rem;">
+        <div class="reveal" style="grid-column: 1 / -1;">
+          <div class="map-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <h3 style="color: var(--text);">Campus Location</h3>
+            <p>123 Lasallian Avenue, Brgy. San Jose, Bislig City<br>Surigao del Sur, Philippines</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>De La Salle John Bosco College</h3>
+        <p>A Lasallian institution committed to academic excellence, holistic formation, and service to the community since 1963.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a onclick="navigate('home')">Home</a></li>
+          <li><a onclick="navigate('about')">About Us</a></li>
+          <li><a onclick="navigate('admissions')">Admissions</a></li>
+          <li><a onclick="navigate('articles')">News</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Programs</h4>
+        <ul>
+          <li><a>Senior High School</a></li>
+          <li><a>Undergraduate</a></li>
+          <li><a>Graduate Studies</a></li>
+          <li><a>Online Learning</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <ul>
+          <li><a>Student Portal</a></li>
+          <li><a>Library</a></li>
+          <li><a>Career Center</a></li>
+          <li><a>Alumni Network</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 De La Salle John Bosco College. All rights reserved. | Lasallian Education Since 1963</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
